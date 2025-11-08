@@ -1,0 +1,7 @@
+
+
+# environment variables
+.env
+
+# ignore all node modules folders
+node_modules/
